@@ -1,8 +1,7 @@
 # Hypersteg Chess Results and Reproduction
 
-This repository contains recorded experiment data, generated figures, the novelty kit, both live harnesses, and a consolidated project report.
+This repository contains recorded experiment data, generated figures, the novelty kit, and both live harnesses.
 
-- [`HYPERSTEG_PROJECT_REPORT.md`](HYPERSTEG_PROJECT_REPORT.md): run index, scheme overview, agent communication examples, results, limitations, and reproduction instructions.
 - `results/`: JSON/JSONL telemetry, PGN games, CSV metrics, PNG figures, and the archived initial live log.
 - `hypersteg_novelty_kit_20261108/`: literature claim ledgers, mechanism/approach taxonomies, network HTML maps, images, and generation/audit tools.
 - `harness/`: pinned Python environment metadata, harness source, prompts, configuration, and validation tests.
